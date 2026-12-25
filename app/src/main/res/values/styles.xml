@@ -1,0 +1,11 @@
+<resources>
+    <string name="wallpaper_description">A live wallpaper from Afterglow.</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:windowBackground">#100E17</item>
+        <item name="android:statusBarColor">#100E17</item>
+        <item name="android:navigationBarColor">#100E17</item>
+        <item name="android:colorAccent">#DEC8FF</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

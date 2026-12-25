@@ -1,0 +1,5 @@
+package: name='com.afterglow.wallpaper' versionCode='13' versionName='0.10.0' platformBuildVersionName='17' platformBuildVersionCode='37' compileSdkVersion='37' compileSdkVersionCodename='17'
+16dfa835c2259e06b29eaea80fc931b06725ea4c0737f64633547850f09feeeb  build/afterglow.apk
+Signer #1 certificate SHA-256 digest: 5ab9d0755d42b8e9b503b78d6c8c44d0e23a512d157d3ce5b463c4408ffcf4cb
+javac 17.0.21.1
+D8 8.10.9-dev (build a7ad18a70460b799d0482e497c109a75bf7f91de from go/r8bot (luci-r8-custom-ci-archive-0-mt8s))
